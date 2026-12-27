@@ -11,7 +11,6 @@ Final-year BSc (Hons) Cyber Security and Forensic Computing student with practic
 
 ## Certifications
 
-- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)
 
 ## About This Portfolio
 
