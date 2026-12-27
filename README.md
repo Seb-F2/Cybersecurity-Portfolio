@@ -8,9 +8,7 @@ Final-year BSc (Hons) Cyber Security and Forensic Computing student with practic
 | Project | Skills Demonstrated | Documentation |
 | --- | --- | --- |
 | SOC/SIEM Home Lab | Endpoint monitoring, alert investigation, event correlation and detection engineering | [View Project](./SOC-SIEM-Home-Lab/) |
-
-## Certifications
-
+| Phishing Email Investigation | Email header analysis, network traffic analysis, threat intelligence and IOC identification | [View Project](./phishing-email-investigation-main/) |
 
 ## About This Portfolio
 
